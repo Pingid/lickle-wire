@@ -1,6 +1,6 @@
 {
   "name": "@lickle/wire",
-  "version": "0.0.0-dev.17",
+  "version": "0.0.1-dev.0",
   "description": "Composable transport, RPC, and state-replication primitives for the browser, workers, and Node. Zero runtime dependencies.",
   "author": "Dan Beaven <dm.beaven@gmail.com>",
   "license": "MIT",
@@ -22,25 +22,17 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
     },
-    "./rpc": {
-      "types": "./dist/rpc/index.d.ts",
-      "import": "./dist/rpc/index.js"
+    "./protocols": {
+      "types": "./dist/protocols/index.d.ts",
+      "import": "./dist/protocols/index.js"
     },
-    "./replica": {
-      "types": "./dist/replica/index.d.ts",
-      "import": "./dist/replica/index.js"
+    "./records": {
+      "types": "./dist/protocols/records/index.d.ts",
+      "import": "./dist/protocols/records/index.js"
     },
-    "./adapter": {
-      "types": "./dist/adapter/index.d.ts",
-      "import": "./dist/adapter/index.js"
-    },
-    "./testing": {
-      "types": "./dist/bus/testing.d.ts",
-      "import": "./dist/bus/testing.js"
-    },
-    "./browser": {
-      "types": "./dist/adapter/browser.d.ts",
-      "import": "./dist/adapter/browser.js"
+    "./topics": {
+      "types": "./dist/protocols/topics/index.d.ts",
+      "import": "./dist/protocols/topics/index.js"
     }
   },
   "files": [
@@ -82,10 +74,11 @@
   },
   "devDependencies": {
     "@lickle/docs": "0.0.2-dev.2",
-    "jsr": "^0.14.3",
-    "prettier": "^3.8.3",
+    "@types/node": "^26.6.12",
+    "jsr": "^0.16.1",
+    "prettier": "^3.10.2",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.0"
+    "vitest": "^5.1.2"
   },
   "prettier": {
     "semi": false,
